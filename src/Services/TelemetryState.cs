@@ -1699,3 +1699,9 @@ public record NodePayload_6338(
     long NodeId = 28120,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 32701</summary>
+public record SessionVector_723(
+    long NodeId = 9320,
+    bool IsActive = true
+);
