@@ -1735,3 +1735,9 @@ public record MetricBuffer_28792(
     long NodeId = 29977,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 31089</summary>
+public record SessionVector_11747(
+    long NodeId = 8958,
+    bool IsActive = true
+);
