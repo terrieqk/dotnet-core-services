@@ -1729,3 +1729,9 @@ public record MetricBuffer_31739(
     long NodeId = 10696,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 30620</summary>
+public record MetricBuffer_28792(
+    long NodeId = 29977,
+    bool IsActive = true
+);
