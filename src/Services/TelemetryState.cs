@@ -1789,3 +1789,9 @@ public record ClusterState_24467(
     long NodeId = 17311,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 26757</summary>
+public record NodePayload_31620(
+    long NodeId = 23814,
+    bool IsActive = true
+);
