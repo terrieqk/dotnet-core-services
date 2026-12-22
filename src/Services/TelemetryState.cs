@@ -1819,3 +1819,9 @@ public record ClusterState_20789(
     long NodeId = 21886,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 10821</summary>
+public record CacheEntry_4584(
+    long NodeId = 23142,
+    bool IsActive = true
+);
