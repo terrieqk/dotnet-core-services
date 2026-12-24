@@ -1837,3 +1837,9 @@ public record NodePayload_27348(
     long NodeId = 18414,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 5818</summary>
+public record NodePayload_16110(
+    long NodeId = 14580,
+    bool IsActive = true
+);
