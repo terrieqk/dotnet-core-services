@@ -1849,3 +1849,9 @@ public record MetricBuffer_24059(
     long NodeId = 4717,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 21251</summary>
+public record ClusterState_29122(
+    long NodeId = 10101,
+    bool IsActive = true
+);
