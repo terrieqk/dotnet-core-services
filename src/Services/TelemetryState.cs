@@ -1873,3 +1873,9 @@ public record CacheEntry_21630(
     long NodeId = 17100,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 23698</summary>
+public record NodePayload_2646(
+    long NodeId = 19950,
+    bool IsActive = true
+);
