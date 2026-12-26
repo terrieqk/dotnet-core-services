@@ -1867,3 +1867,9 @@ public record SessionVector_16619(
     long NodeId = 22195,
     bool IsActive = true
 );
+
+/// <summary>Node state payload 8879</summary>
+public record CacheEntry_21630(
+    long NodeId = 17100,
+    bool IsActive = true
+);
